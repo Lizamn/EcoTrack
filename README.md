@@ -161,6 +161,20 @@ Code0 provided review suggestions; implementation decisions and testing were per
 - Exportable activity and emission reports.
 - More detailed emission factor references.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png.png)
+
+### Activity Form
+![Activity Form](screenshots/activityform.png.png)
+
+### Category Breakdown
+![Category Breakdown](screenshots/category.png.png)
+
+### Activity History
+![Activity History](screenshots/history.png.png)
+
 ## Author
 
 **Liza**
